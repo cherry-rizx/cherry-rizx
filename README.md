@@ -71,5 +71,5 @@ const hanyz = {
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Thanks for visiting" width="100%" />
+  <img src="./assets/footer-v2.svg" alt="Thanks for visiting" width="100%" />
 </p>
