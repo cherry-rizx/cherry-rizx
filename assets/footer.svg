@@ -18,7 +18,7 @@
     <style>
       .sway { animation: sway 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
       @keyframes sway { 0%,100% { transform: rotate(-12deg) } 50% { transform: rotate(12deg) } }
-      .t { font: 700 22px 'Segoe UI', 'Inter', Arial, sans-serif; fill: #e6edf3; }
+      .t { font: 700 22px 'Segoe UI', 'Inter', Arial, sans-serif; fill: #a371f7; }
       .jp { font: 700 16px 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', 'IPAGothic', sans-serif; fill: #ff9ccc; letter-spacing: 3px; }
     </style>
   </defs>
